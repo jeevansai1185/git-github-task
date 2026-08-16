@@ -1,29 +1,7 @@
-<!DOCTYPE html>
 <html>
-<head>
-    <title>Jeevan Website</title>
-    <style>
-        body {
-            font-family: Arial;
-            text-align: center;
-            background: #111827;
-            color: white;
-            padding: 100px;
-        }
-        h1 { color: #38bdf8; }
-        button {
-            padding: 10px 20px;
-            background: #38bdf8;
-            border: none;
-            border-radius: 20px;
-        }
-    </style>
-</head>
+<head><title>Jeevan</title></head>
 <body>
-
-    <h1>Hi, I'm Jeevan 👋</h1>
-    <p>Aspiring DevOps Engineer</p>
-    <button>Contact Me</button>
-
+<h1>Hello, I'm Jeevan</h1>
+<p>Aspiring DevOps Engineer</p>
 </body>
 </html>
