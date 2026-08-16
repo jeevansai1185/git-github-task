@@ -1,7 +1,7 @@
 <html>
-<head><title>Jeevan</title></head>
+<head><title>Jeevansai AWS </title></head>
 <body>
 <h1>Hello, I'm Jeevan</h1>
 <p>Aspiring DevOps Engineer</p>
 </body>
-</html>
+</html>    
